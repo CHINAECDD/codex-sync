@@ -7,7 +7,7 @@
 *.db-wal
 server_stderr.log
 agent_state.json
+*.log
 .vscode/
 .idea/
-*.log
-__pycache__/
+outputs/
