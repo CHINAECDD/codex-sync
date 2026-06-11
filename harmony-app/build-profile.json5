@@ -1,0 +1,44 @@
+{
+  app: {
+    bundleName: com.codexsync.app,
+    vendor: CodexSync,
+    versionCode: 1000001,
+    versionName: 1.0.0,
+    icon: ",
+    label: ",
+    apiReleaseType: Release,
+    compileSdkVersion: 10,
+    compatibleSdkVersion: 10,
+    targetSdkVersion: 10
+  },
+  buildOption: {
+    arkOptions: {
+      strictMode: none
+    },
+    sourceOption: {
+      sourcePath: ./entry
+    }
+  },
+  modules: [
+    {
+      name: entry,
+      srcPath: ./entry,
+      abilities: [
+        {
+          name: MainAbility,
+          srcEntrance: ./ets/App.ets,
+          description: ",
+          icon: ",
+          label: ",
+          visible: true,
+          skills: [
+            {
+              actions: [action.system.home],
+              entities: [entity.system.home]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

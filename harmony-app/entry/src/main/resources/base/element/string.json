@@ -1,0 +1,56 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "CodexSync"
+    },
+    {
+      "name": "mainability_description",
+      "value": "Codex mobile sync assistant"
+    },
+    {
+      "name": "entry_desc",
+      "value": "CodexSync main module"
+    },
+    {
+      "name": "login_title",
+      "value": "CodexSync"
+    },
+    {
+      "name": "login_subtitle",
+      "value": "Codex on your phone"
+    },
+    {
+      "name": "email_placeholder",
+      "value": "Email"
+    },
+    {
+      "name": "password_placeholder",
+      "value": "Password"
+    },
+    {
+      "name": "login_button",
+      "value": "Login"
+    },
+    {
+      "name": "register_button",
+      "value": "Register"
+    },
+    {
+      "name": "no_threads",
+      "value": "No conversations yet"
+    },
+    {
+      "name": "sync_note",
+      "value": "Make sure Desktop Agent is running"
+    },
+    {
+      "name": "settings",
+      "value": "Settings"
+    },
+    {
+      "name": "logout",
+      "value": "Logout"
+    }
+  ]
+}

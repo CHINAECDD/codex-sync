@@ -1,0 +1,37 @@
+{
+  module: {
+    name: entry,
+    type: entry,
+    srcEntrance: ./ets/App.ets,
+    description: ",
+    mainElement: MainAbility,
+    deviceTypes: [phone, tablet],
+    deliveryWithInstall: true,
+    installationFree: false,
+    pages: ",
+    abilities: [
+      {
+        name: MainAbility,
+        srcEntrance: ./ets/App.ets,
+        description: ",
+        icon: ",
+        label: ",
+        startWindowIcon: ",
+        startWindowBackground: #F5F5F5,
+        visible: true,
+        skills: [
+          {
+            actions: [action.system.home],
+            entities: [entity.system.home]
+          }
+        ],
+        configChanges: [locale, orientation, screenSize]
+      }
+    ],
+    requestPermissions: [
+      {
+        name: ohos.permission.INTERNET
+      }
+    ]
+  }
+}

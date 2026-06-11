@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+    environment:
+      - DATABASE_URL=postgresql+asyncpg://codexsync:codexsync123@db:5432/codexsync
+      - SECRET_KEY=change-this-to-a-real-random-secret-key
+      - SERVER_HOST=0.0.0.0
+      - SERVER_PORT=8000
+      - CORS_ORIGINS=["*"]
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - codex-sync-net
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: codexsync
+      POSTGRES_PASSWORD: codexsync123
+      POSTGRES_DB: codexsync
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U codexsync"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - codex-sync-net
+
+volumes:
+  pgdata:
+
+networks:
+  codex-sync-net:
+    driver: bridge

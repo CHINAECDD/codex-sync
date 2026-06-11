@@ -1,0 +1,56 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "CodexSync"
+    },
+    {
+      "name": "mainability_description",
+      "value": "Codex 手机同步助手"
+    },
+    {
+      "name": "entry_desc",
+      "value": "CodexSync 主模块"
+    },
+    {
+      "name": "login_title",
+      "value": "CodexSync"
+    },
+    {
+      "name": "login_subtitle",
+      "value": "手机上的 Codex 助手"
+    },
+    {
+      "name": "email_placeholder",
+      "value": "邮箱"
+    },
+    {
+      "name": "password_placeholder",
+      "value": "密码"
+    },
+    {
+      "name": "login_button",
+      "value": "登录"
+    },
+    {
+      "name": "register_button",
+      "value": "注册"
+    },
+    {
+      "name": "no_threads",
+      "value": "暂无对话记录"
+    },
+    {
+      "name": "sync_note",
+      "value": "请确保桌面代理正在运行"
+    },
+    {
+      "name": "settings",
+      "value": "设置"
+    },
+    {
+      "name": "logout",
+      "value": "退出登录"
+    }
+  ]
+}
